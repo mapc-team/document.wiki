@@ -1,15 +1,3 @@
-### **스스로 확인할 사항**
-
-- IPv4 주소 체계와 IPv6 주소 체계를 비교하고 정리한다.
-- 서브넷을 구분하고 나누는 이유는 무엇일까?
-- 본인의 내부 IP와 공인 IP 주소를 확인한다. 서로 다른 IP를 사용해야 하며, 공유기는 어떻게 동작하는지 정리한다.
-
-### **다같이 확인할 사항**
-
-- IP를 확인하는 명령으로 서로 공인 IP 주소를 비교해본다. 만약 IP 주소 숫자가 비슷하면 가까이에 있는 걸까?
-- 자동 주소 할당 대신 수동 할당을 할 경우 충돌나면 어떻게 되는지 토론한다.
-- 브로드캐스트 주소로 전송하는 경우 동작 방식에 대해 학습하고 정리한다.
-
 ### IPv4 주소 체계와 IPv6 주소 체계를 비교하고 정리
 
 ### **IPv4**
@@ -26,7 +14,7 @@ IPv4는 패킷 교환 **네트워크 상에서 데이터를 교환하기 위한 
 
 - **IP Address**
 
-    ![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/9f8318f5-a1a0-480d-b39f-ea08a005ec02/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/9f8318f5-a1a0-480d-b39f-ea08a005ec02/Untitled.png)
+![ipaddrss](https://user-images.githubusercontent.com/57888770/103062648-292ab900-45f2-11eb-867b-3502344654b4.png)
 
     IPv4의 주소체계는 총 12자리이며 네 부분으로 나뉜다. 각 부분은 0~255까지 3자리의 수로 표현
 
@@ -38,7 +26,7 @@ IPv4는 패킷 교환 **네트워크 상에서 데이터를 교환하기 위한 
 
 - **네트워크 클래스 별 IP Address**
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e8a44260-5035-46ba-91b2-aaf2f6813273/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e8a44260-5035-46ba-91b2-aaf2f6813273/Untitled.png)
+![classIP](https://user-images.githubusercontent.com/57888770/103062644-2760f580-45f2-11eb-9e53-29fe2ec43e3e.png)
 
 → 표현할 수 있는 호스트의 수가 많을 수록 규모가 크다고 할 수 있다.
 
@@ -58,7 +46,7 @@ IPv4 프로토콜의 주소가 32비트라는 제한된 주소 공간 및 국가
 
     IPv6는 여러가지 새로운 기능을 제공하는 동시에 **기존 IPv4와의 호환성을 최대로 하는 방향**으로 설계되었다. 때문에 몇몇 예외(FTP, NTPv3 등)를 제외하고 대부분의 네트워크 수준 상위 프로토콜들은 **큰 수정 없이 IPv6 상에서 동작할 수 있다.**
 
-    ![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c04a23a7-5f2a-4ce2-b876-68678655deac/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c04a23a7-5f2a-4ce2-b876-68678655deac/Untitled.png)
+![classIP2](https://user-images.githubusercontent.com/57888770/103062645-27f98c00-45f2-11eb-9b83-5668ab569804.png)
 
 - **IPv6의 특징**
 
@@ -102,7 +90,7 @@ IPv4 프로토콜의 주소가 32비트라는 제한된 주소 공간 및 국가
 
         → 유니캐스트, 멀티캐스트, 애니캐스
 
-        ![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3071aaa9-9b86-46d1-a05e-388c7121f0a7/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3071aaa9-9b86-46d1-a05e-388c7121f0a7/Untitled.png)
+![IP비교](https://user-images.githubusercontent.com/57888770/103062646-28922280-45f2-11eb-81c5-d69d38ba2cc2.png)
 
 ### 서브넷팅은 왜 할까?
 
@@ -172,7 +160,7 @@ IPv4 프로토콜의 주소가 32비트라는 제한된 주소 공간 및 국가
 
 실행 → cmd → ipconfig를 입력했을 때 IP 주소가 저 범위에 포함되는 경우에는 네이버나 다음같이 포털사이트에서 'ip주소'라고 검색하면 자신의 현재 공인 아이피를 확인할 수 있다.
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/585bb0e4-ac98-4fbc-8335-2031f5feed62/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/585bb0e4-ac98-4fbc-8335-2031f5feed62/Untitled.png)
+![공유기동작원리](https://user-images.githubusercontent.com/57888770/103062634-24660500-45f2-11eb-9745-be25ade43943.png)
 
 ISP-Supplied Router/Modem : SK브로드밴드
 
@@ -270,4 +258,4 @@ YourWireless Router : IPTIME
 
 → network bits + subnet bits + all 1 value host bits
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3ef298db-e1b0-4308-a93c-2a95f2885a94/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3ef298db-e1b0-4308-a93c-2a95f2885a94/Untitled.png)
+![브로드캐스트](https://user-images.githubusercontent.com/57888770/103062640-26c85f00-45f2-11eb-916a-060cf44bee4f.png)
