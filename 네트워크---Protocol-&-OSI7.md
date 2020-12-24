@@ -1,6 +1,6 @@
 ## 웹 동작 방식
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/d1cd55fd-7ce7-48f2-a79f-752498e40cb7/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/d1cd55fd-7ce7-48f2-a79f-752498e40cb7/Untitled.png)
+![웹통신과정](https://user-images.githubusercontent.com/57888770/103062245-03e97b00-45f1-11eb-973f-08a3f228f602.png)
 
 1) 웹브라우저
 
@@ -38,7 +38,9 @@
 
 ## GET 방식과 POST 방식의 차이
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/ad2bd7fd-2742-4cee-a767-8637a0d43537/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/ad2bd7fd-2742-4cee-a767-8637a0d43537/Untitled.png)
+![get_post](https://user-images.githubusercontent.com/57888770/103062276-11066a00-45f1-11eb-8b33-6375933e4691.png)
+
+**이미지 오류 있음, 첫번째 속성이 반대**
 
 **GET 방식**은 HTTP Request Message의 Header 부분의 Url에 요청 데이터를 담아 보낸다.
 
@@ -61,7 +63,7 @@ https://developer.mozilla.org/ko/docs/Web/HTTP/Caching
 
 ## TCP와 UDP의 차이
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b0fc31b9-17e8-4457-81a6-6954407f405d/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b0fc31b9-17e8-4457-81a6-6954407f405d/Untitled.png)
+![tcp_udp](https://user-images.githubusercontent.com/57888770/103062300-1a8fd200-45f1-11eb-977c-4087c78c311f.png)
 
 TCP의 경우 3way-handshaking 과정을 통해 연결, 신뢰성을 보장하지만 속도가 느린편이다.
 
@@ -84,13 +86,13 @@ SYN 'synchronize sequence numbers'
 ACK 'acknowledgment'
 ```
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/74c6f1df-a84d-4868-b39b-af0f62c4edbf/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/74c6f1df-a84d-4868-b39b-af0f62c4edbf/Untitled.png)
+![3wayhandshaking](https://user-images.githubusercontent.com/57888770/103062288-1794e180-45f1-11eb-80e4-37f2510519b7.png)
 
 ### 4way-Handshaking
 
 3way-Hanshaking의 경우 연결을 위한 절차라고하면, 4way-Handshaking은 세션을 종료하기 위한 절차
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/4a93e80f-6790-4f5e-9d03-dd6d04d4d8ec/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/4a93e80f-6790-4f5e-9d03-dd6d04d4d8ec/Untitled.png)
+![4wayhandshaking](https://user-images.githubusercontent.com/57888770/103062290-182d7800-45f1-11eb-9710-e15a47ee44c5.png)
 
 ```swift
 [STEP 1]
@@ -168,14 +170,14 @@ HTTP <-> SSL <-> TCP
 
 ## (1계층) 물리 계층
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/4de1635f-c546-4526-946c-9277cbbf5d83/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/4de1635f-c546-4526-946c-9277cbbf5d83/Untitled.png)
+![1layer](https://user-images.githubusercontent.com/57888770/103062284-15cb1e00-45f1-11eb-8178-c7a587f46a6c.png)
 
 - 단지 데이터 전달 역할만을 수행
 - 1계층 장비 : 케이블, 리피터, 허브
 
 ## (2계층) 데이터링크 계층
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f52a1fc8-771c-4625-b90f-996234593091/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f52a1fc8-771c-4625-b90f-996234593091/Untitled.png)
+![2layer](https://user-images.githubusercontent.com/57888770/103062285-1663b480-45f1-11eb-922a-dd017d13c5a5.png)
 
 - 물리적인 연결을 통해 인접한 두 장치의 신뢰성있는 정보 담당
 - **MAC 주소와 제어정보를 전송,** 헤더를 통해 캡슐화 및 캡슐화 해제
@@ -184,7 +186,7 @@ HTTP <-> SSL <-> TCP
 
 ## (3계층) 네트워크 계층
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/16433332-78a8-4c31-8ae6-8b6318c23c80/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/16433332-78a8-4c31-8ae6-8b6318c23c80/Untitled.png)
+![3layer](https://user-images.githubusercontent.com/57888770/103062286-16fc4b00-45f1-11eb-9798-f09f7da420eb.png)
 
 - 데이터를 목적지까지 가장 안전하고 빠르게 전달
 - 패킷은 **목적지까지 경로를 설정**, 헤더를 통해 캡슐화 또는 캡슐화 해제
@@ -193,7 +195,7 @@ HTTP <-> SSL <-> TCP
 
 ## (4계층) 전송 계층
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/6b301d00-fcdc-4f16-bd99-caa9dea1a58d/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/6b301d00-fcdc-4f16-bd99-caa9dea1a58d/Untitled.png)
+![4layer](https://user-images.githubusercontent.com/57888770/103062289-182d7800-45f1-11eb-9cb9-e2b2a232e72c.png)
 
 - 종단 간(End-to-End)에 신뢰성있고, 정확한 데이터를 전송
 - 종단 간의 **에러복구와 흐름제어 담당**, 헤더를 통해 캡슐화 및 캡슐화 해제
@@ -202,7 +204,7 @@ HTTP <-> SSL <-> TCP
 
 ## (5계층) 세션 계층
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/733bb237-d57d-4b52-8f52-aae224090e2f/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/733bb237-d57d-4b52-8f52-aae224090e2f/Untitled.png)
+![5layer](https://user-images.githubusercontent.com/57888770/103062292-18c60e80-45f1-11eb-9fc0-cd564a9b3c83.png)
 
 - 통신장치간 상호작용 및 동기화
 - 연결 세션에서 데이터 교환과 에러 발생시 복구를 관리 (논리적인 연결을 담당)
@@ -211,7 +213,7 @@ HTTP <-> SSL <-> TCP
 
 ## (6계층) 표현 계층
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/49a3c051-946d-4be4-a300-742d0e2379ce/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/49a3c051-946d-4be4-a300-742d0e2379ce/Untitled.png)
+![6layer](https://user-images.githubusercontent.com/57888770/103062293-195ea500-45f1-11eb-9706-118de89ab046.png)
 
 - 데이터 표현에 차이가 있는 처리에 제어 구조를 제공
 - 전송하는 데이터의 인코딩, 디코딩, 암호화, 코드 변화
@@ -219,7 +221,7 @@ HTTP <-> SSL <-> TCP
 
 ## (7계층) 응용 계층
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/dc4fdc5b-05b2-429a-be76-6adb4ed0e307/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/dc4fdc5b-05b2-429a-be76-6adb4ed0e307/Untitled.png)
+![7layer](https://user-images.githubusercontent.com/57888770/103062294-195ea500-45f1-11eb-9ffa-b8a98d613517.png)
 
 - 사용자와 가장 밀접한 계층, 인터페이스 역할
 - 응용 프로세스간 정보 교환
@@ -227,7 +229,7 @@ HTTP <-> SSL <-> TCP
 
 ## TCP/IP 4계층
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/7b1e9119-286a-445c-9144-893bc8481ae4/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/7b1e9119-286a-445c-9144-893bc8481ae4/Untitled.png)
+![tcp7layer](https://user-images.githubusercontent.com/57888770/103062301-1a8fd200-45f1-11eb-9ba6-703231295883.png)
 
 ## (1계층) 네트워크 엑세스 계층
 
