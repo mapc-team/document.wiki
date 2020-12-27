@@ -37,4 +37,8 @@
 ## Binary Heap
 - 배열에 기반한 `Complete Binary Tree`
 - 배열에 트리의 값들을 넣어줄 때, 0번째는 건너 뛰고 1번 index부터 루트노드가 시작됨(노드의 고유번호와 배열의 index를 일치 시켜 혼동을 줄이기 위함)
-- **Max Heap** : 각 노드의 값이 해당 children의 값보다 크거나 같은 complete binary tree (Min Heap은 반대)
+#### Max Heap
+- 각 노드의 값이 해당 children의 값보다 크거나 같은 complete binary tree (Min Heap은 반대)
+- Max heap에서는 루트노드가 가장 크므로, 최대값 찾는데 O(1), complete binary tree이기 때문에 배열을 사용하여 Random Access 가능
+- 삽입: heap에 데이터를 삽입하고 heap 속성을 충족하는지 확인한 뒤 위반할 경우 heap속성을 충족하도록 재구성을함
+<img src="https://github.com/walbatrossw/java-data-structures/blob/master/ch10-binary-heaps/img/max-heap-insert.gif?raw=true" width=400>
