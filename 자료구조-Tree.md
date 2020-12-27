@@ -53,4 +53,10 @@
 - Search, Insert, Delete에 O(logn)의 시간복잡도
 - 동일 갯수의 노드일 때, Depth를 최소화하여 시간복잡도를 줄임 (depth가 최소가 되려면 complete binary tree)
 
-### Red-b
+### Red-Black Tree의 정의
+- 각 노드는 `Red` 또는 `Black`이라는 색깔을 갖는다.
+- Root node의 색은 `Black`이다.
+- 각 leaf node는 `Black`이다.
+- 어떤 노드의 색깔이 `Red`라면 두 개의 children의 색깔은 모두 `Black`이다.
+- 각 노드에 대해서 노드로부터 descendant leaves까지의 단순 경로는 모두 같은 수의 black nodes들을 포함하고 있다. 이를 `Black-Height`라고 한다.
+_cf) Black-Height: 노드 x 로부터 노드 x 를 포함하지 않은 leaf node 까지의 simple path 상에 있는 black nodes 들의 개수_
