@@ -14,7 +14,7 @@
 ## Binary Tree(이진 트리)
 - 루트 노드을 중심으로 두 개의 서브트리로 나누어지며 나눠어진 두 서브트리도 모두 이진트리여야 함
 - 트리에서는 각 층별로 숫자를 매겨서 이를 트리의 Level(레벨)이라고 함(루트 노드의 레벨은 0). 트리의 최고 레벨을 가리켜 해당 트리의 height(높이)라고 함.
-<img src="https://i.imgur.com/3sUWVY2.png" width=500>
+<img src="https://i.imgur.com/3sUWVY2.png" width=400>
 
 <img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FbasuDg%2FbtqBLjK1HJu%2FA1RVGNWfHZ5ixFLS8OcgTk%2Fimg.png" width=700>
 
