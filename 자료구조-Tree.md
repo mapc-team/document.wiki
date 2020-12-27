@@ -40,5 +40,9 @@
 #### Max Heap
 - 각 노드의 값이 해당 children의 값보다 크거나 같은 complete binary tree (Min Heap은 반대)
 - Max heap에서는 루트노드가 가장 크므로, 최대값 찾는데 O(1), complete binary tree이기 때문에 배열을 사용하여 Random Access 가능
-- 삽입: heap에 데이터를 삽입하고 heap 속성을 충족하는지 확인한 뒤 위반할 경우 heap속성을 충족하도록 재구성을함
+- Max heap에서 최소값을 찾으려면 O(logn)으로 접근할 수 있다. 
+#### Heap연산
+- **삽입** : heap에 데이터를 삽입하고 heap 속성을 충족하는지 확인한 뒤 위반할 경우 heap속성을 충족하도록 재구성을함(heapify)
 <img src="https://github.com/walbatrossw/java-data-structures/blob/master/ch10-binary-heaps/img/max-heap-insert.gif?raw=true" width=400>
+- **삭제** : 삭제하려는 항목을 제거한 뒤 그 자리에 마지막 항목을 놓고 다시 heapify 과정을 거친다.
+<img src="https://github.com/walbatrossw/java-data-structures/blob/master/ch10-binary-heaps/img/max-heap-remove.gif?raw=true" width=400>
