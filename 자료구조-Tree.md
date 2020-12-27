@@ -44,5 +44,13 @@
 #### Heap연산
 - **삽입** : heap에 데이터를 삽입하고 heap 속성을 충족하는지 확인한 뒤 위반할 경우 heap속성을 충족하도록 재구성을함(heapify)
 <img src="https://github.com/walbatrossw/java-data-structures/blob/master/ch10-binary-heaps/img/max-heap-insert.gif?raw=true" width=400>
+
 - **삭제** : 삭제하려는 항목을 제거한 뒤 그 자리에 마지막 항목을 놓고 다시 heapify 과정을 거친다.
 <img src="https://github.com/walbatrossw/java-data-structures/blob/master/ch10-binary-heaps/img/max-heap-remove.gif?raw=true" width=400>
+
+## Red Black Tree
+- RBT(Red-Black Tree)는 BST를 기반으로 하는 트리 형식의 자료구조
+- Search, Insert, Delete에 O(logn)의 시간복잡도
+- 동일 갯수의 노드일 때, Depth를 최소화하여 시간복잡도를 줄임 (depth가 최소가 되려면 complete binary tree)
+
+### Red-b
