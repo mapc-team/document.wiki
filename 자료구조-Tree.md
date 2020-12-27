@@ -58,5 +58,5 @@
 - Root node의 색은 `Black`이다.
 - 각 leaf node는 `Black`이다.
 - 어떤 노드의 색깔이 `Red`라면 두 개의 children의 색깔은 모두 `Black`이다.
-- 각 노드에 대해서 노드로부터 descendant leaves까지의 단순 경로는 모두 같은 수의 black nodes들을 포함하고 있다. 이를 `Black-Height`라고 한다.
+- 각 노드에 대해서 노드로부터 descendant leaves까지의 단순 경로는 모두 같은 수의 black nodes들을 포함하고 있다. 이를 `Black-Height`라고 한다.   
 _cf) Black-Height: 노드 x 로부터 노드 x 를 포함하지 않은 leaf node 까지의 simple path 상에 있는 black nodes 들의 개수_
