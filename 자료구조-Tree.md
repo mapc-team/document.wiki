@@ -24,6 +24,8 @@
 - 배열로 구성된 Binary Tree는 노드의 개수가 n 개이고 root가 0이 아닌 1에서 시작할 때, i 번째 노드에 대해서 parent(i) = i/2 , left_child(i) = 2i , right_child(i) = 2i + 1 의 index 값을 갖는다.
 
 ## BST (Binary Search Tree)
+<img src="https://i.imgur.com/HBthwOc.png" width=500>
+
 > - 규칙1. 이진 탐색 트리의 노드에 저장된 키는 유일하다.
 > - 규칙2. 부모의 키가 왼쪽 자식노드의 키보다 크다.
 > - 규칙3. 부모의 키가 오른쪽 자식 노드의 키보다 작다.
