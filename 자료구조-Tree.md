@@ -24,7 +24,7 @@
 - 배열로 구성된 Binary Tree는 노드의 개수가 n 개이고 root가 0이 아닌 1에서 시작할 때, i 번째 노드에 대해서 parent(i) = i/2 , left_child(i) = 2i , right_child(i) = 2i + 1 의 index 값을 갖는다.
 
 ## BST (Binary Search Tree)
-<img src="https://i.imgur.com/HBthwOc.png" width=400>
+<img src="https://i.imgur.com/HBthwOc.png" width=300>
 
 > - 규칙1. 이진 탐색 트리의 노드에 저장된 키는 유일하다.
 > - 규칙2. 부모의 키가 왼쪽 자식노드의 키보다 크다.
@@ -34,4 +34,7 @@
 - 이진 탐색트리의 탐색 연산은 O(logn). 정확히 말하자면 O(h) 트리의 높이를 하나씩 더해 갈수록 추가할 수 있는 노드의 수가 두배씩 증가.
 - 편향트리(Skewed Tree)일 경우 Worst Case이며 시간복잡도는 O(n)이 된다.
 
-
+## Binary Heap
+- 배열에 기반한 `Complete Binary Tree`
+- 배열에 트리의 값들을 넣어줄 때, 0번째는 건너 뛰고 1번 index부터 루트노드가 시작됨(노드의 고유번호와 배열의 index를 일치 시켜 혼동을 줄이기 위함)
+- **Max Heap** : 각 노드의 값이 해당 children의 값보다 크거나 같은 complete binary tree (Min Heap은 반대)
