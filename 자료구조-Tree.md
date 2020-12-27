@@ -14,7 +14,7 @@
 ## Binary Tree(이진 트리)
 - 루트 노드을 중심으로 두 개의 서브트리로 나누어지며 나눠어진 두 서브트리도 모두 이진트리여야 함
 - 트리에서는 각 층별로 숫자를 매겨서 이를 트리의 Level(레벨)이라고 함(루트 노드의 레벨은 0). 트리의 최고 레벨을 가리켜 해당 트리의 height(높이)라고 함.
-<img src="https://i.imgur.com/3sUWVY2.png" width=400>
+<img src="https://i.imgur.com/3sUWVY2.png" width=500>
 
 <img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FbasuDg%2FbtqBLjK1HJu%2FA1RVGNWfHZ5ixFLS8OcgTk%2Fimg.png" width=700>
 
@@ -24,7 +24,7 @@
 - 배열로 구성된 Binary Tree는 노드의 개수가 n 개이고 root가 0이 아닌 1에서 시작할 때, i 번째 노드에 대해서 parent(i) = i/2 , left_child(i) = 2i , right_child(i) = 2i + 1 의 index 값을 갖는다.
 
 ## BST (Binary Search Tree)
-<img src="https://i.imgur.com/HBthwOc.png" width=500>
+<img src="https://i.imgur.com/HBthwOc.png" width=400>
 
 > - 규칙1. 이진 탐색 트리의 노드에 저장된 키는 유일하다.
 > - 규칙2. 부모의 키가 왼쪽 자식노드의 키보다 크다.
