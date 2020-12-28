@@ -60,3 +60,22 @@
 - 어떤 노드의 색깔이 `Red`라면 두 개의 children의 색깔은 모두 `Black`이다.
 - 각 노드에 대해서 노드로부터 descendant leaves까지의 단순 경로는 모두 같은 수의 black nodes들을 포함하고 있다. 이를 `Black-Height`라고 한다.   
 _cf) Black-Height: 노드 x 로부터 노드 x 를 포함하지 않은 leaf node 까지의 simple path 상에 있는 black nodes 들의 개수_
+
+### Red-Black Tree의 특징
+- Binary Search Tree이므로 BST의 특징을 모두 같는다.
+- Root node부터 leaf node까지의 모든 경로 중 최소 경로와 최대경로의 크기비율은 2보다 크지 않다. 이러한 상태를 `balanced`상태라고 함
+- 노드의 child가 없을 경우 child를 가리키는 포인터는 NIL값을 저장한다. 이러한 NIL들을 leaf node로 간주한다.
+
+### 삽입
+- BST의 특성을 유지하면서 노드를 삽입.
+- 삽입된 노드의 색은 **Red**. (Black-Height변경을 최소화 하기 위함)
+- RBT의 특성에 위배(violation)시 노드의 색을 조정하고, Black-Height가 위배되었다면 rotation을 통해 height를 조정.
+-> 이러한 과정으로 RBT의 동일한 heigt를 가진 internal node들의 Black-Height가 같아지고 최소, 최대 경로의 크기 비율이 2미만으로 유지됨
+
+### 삭제
+- BST 특성을 유지하면서 해당 노드를 삭제.
+- 삭제될 노드의 child의 갯수에 따라 rotation 방법이 달라짐
+- 지워진 노드의 색이 Black이면 Black-Height가 1 감소한 경로에 black node가 1개 추가되도록 rotation 하고 노드의 색을 조정
+- 지워진 노드의 색이 Red면 Violation이 발생하지 않으므로 RBT가 그대로 유지된다.
+
+ 
