@@ -35,3 +35,17 @@ _스케줄링 대상은 Ready Queue에 있는 프로세스들이다._
 - 무기한 봉쇄(Indefinite blocking): 실행준비는 되어있으나 CPU를 사용못하는 프로세스를 CPU가 무한 대기하는 상태
 #### 해결책
 - aging: 우선순위가 낮은 프로세스라도 오래 기다리면 우선순위를 높여줌
+
+## Round Robin
+#### 특징
+- 각 프로세스는 동일한 크기의 할당시간(time quantum)을 갖게 된다.
+- 할당 시간이 지나면 프로세스는 선점당하고 ready queue의 제일 뒤에 가서 다시 줄을 선다.
+- `RR`은 CPU 사용시간이 랜덤한 프로세스들이 섞여있을 경우에 효율적
+- `RR`이 가능한 이유는 프로세스의 context를 save할 수 있기 때문이다.
+#### 장점
+- `Response time`이 빨라진다.
+- n개의 프로세스가 ready queue에 있고 할당 시간이 q(time quantum)인 경우 각 프로세스는 q 단위로 CPU 시간의 1/n을 얻는다. 즉, 어떤 프로세스도 (n-1)q time unit이상 기다리지 않는다.
+- 프로세스가 기다리는 시간이 CPU를 사용할 만큼 증가한다. (공정한 스케줄링)
+#### 주의할 점
+- `time quantum`이 너무 커지면 `FCFS`와 같아진다.
+- `time quantum`이 너무 작으면 잦은 context switching으로 인해 overhead가 발생한다.
