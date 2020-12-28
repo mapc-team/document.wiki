@@ -54,6 +54,8 @@
 - 동일 갯수의 노드일 때, Depth를 최소화하여 시간복잡도를 줄임 (depth가 최소가 되려면 complete binary tree)
 
 ### Red-Black Tree의 정의
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Red-black_tree_example.svg/750px-Red-black_tree_example.svg.png" width=500>
+
 - 각 노드는 `Red` 또는 `Black`이라는 색깔을 갖는다.
 - Root node의 색은 `Black`이다.
 - 각 leaf node는 `Black`이다.
@@ -70,7 +72,7 @@ _cf) Black-Height: 노드 x 로부터 노드 x 를 포함하지 않은 leaf node
 - BST의 특성을 유지하면서 노드를 삽입.
 - 삽입된 노드의 색은 **Red**. (Black-Height변경을 최소화 하기 위함)
 - RBT의 특성에 위배(violation)시 노드의 색을 조정하고, Black-Height가 위배되었다면 rotation을 통해 height를 조정.
--> 이러한 과정으로 RBT의 동일한 heigt를 가진 internal node들의 Black-Height가 같아지고 최소, 최대 경로의 크기 비율이 2미만으로 유지됨
+-> 이러한 과정으로 RBT의 동일한 height를 가진 internal node들의 Black-Height가 같아지고 최소, 최대 경로의 크기 비율이 두배 이상이 될 수 없다.
 
 ### 삭제
 - BST 특성을 유지하면서 해당 노드를 삭제.
