@@ -15,7 +15,7 @@ _스케줄링 대상은 Ready Queue에 있는 프로세스들이다._
 #### 문제점
 - Starvation: CPU 사용시간이 긴 프로세스는 거의 영원히 CPU를 할당 받지 못할 수 있다.
 
-## SRT(Shortest Remaining time First)
+## SRTF(Shortest Remaining Time First)
 #### 특징
 - 새로운 프로세스가 도착할 때마다 새로운 스케줄링이 이루어진다.
 - 선점형(Preemptive)스케줄링
