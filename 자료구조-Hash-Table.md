@@ -18,4 +18,20 @@
 > 2. Quadratic Probing: 2차 함수를 이용해 탐색할 위치를 찾는다.
 > 3. Double Hashing Probing: 하나의 해쉬함수에서 충돌이 발생하면 2차 해쉬함수를 이용해 새로운 주소를 할당한다. (위 두가지 방법에 비해 연산량이 많음)
 
+#### 2. Separate Chaining 방식(분리 연결법)
+- 일반적으로  Open Addressing 은 Separate Chaining 보다 느리다. Open Addressing 의 경우 해시 버킷을 채운 밀도가 높아질수록 Worst Case 발생 빈도가 더 높아지기 때문이다. 반면 Separate Chaining 방식의 경우 해시 충돌이 잘 발생하지 않도록 보조 해시 함수를 통해 조정할 수 있다면 Worst Case 에 가까워 지는 빈도를 줄일 수 있다.
+
+> **연결리스트를 사용하는 방식(Linked List)**
+> - 각각의 버킷을 연결리스트(Linked List)로 만들어 Collision이 발생하면 해당 bucket의 list에 추가하는 방식
+> - 연결리스트의 장단점 그대로 삽입, 삭제가 간단하지만 작은 데이터들을 저장할 때 오버헤드가 크다.
+> - 버킷을 계속해서 사용하는 Open Address에 비해 테이블의 확장을 늦출 수 있다.
+
+> **Tree를 사용하는 방식(Red-Black Tree)**
+> - 기본적인 알고리즘은 Separate Chaining과 동일. 연결리스트 대신 트리를 사용
+> - 데이터가 많은 경우 Tree 사용, 적은 경우 연결리스트 사용. 데이터 갯수가 적을 때 worst case의 경우 성능 차이는 별로 없다. 그러나 트리는 기본 메모리 사용량이 많기 때문에 데이터가 적은 경우 연결리스트 사용
+
+#### 데이터가 적다는 기준?
+- key-value 쌍의 갯수가 6개, 8개 기준이다.
+- 
+
 
