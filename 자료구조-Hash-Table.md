@@ -11,4 +11,11 @@
 - Hash function을 무조건 1:1로 만드는 것보다 Collision을 최소화 하는 방향으로 설계 및 **collision을 어떻게 대응할 것인가**가 더 중요
 - Collision이 많아질수록 Search에 필요한 Time Complexity가 O(1)에서 O(n)에 가까워짐. -> hashing된 인덱스에 이미 다른 값들이 들어있다면 세 데이터를 저장할 다른 위치를 찾은 후에 저장.
 
+### Resolve Conflict
+#### 1. Open Address 방식(개방 주소법)
+- 해시 충돌이 발생하면 **다른 해시버킷에 해당 자료를 삽입하는 방식**
+> 1. Linear Probing : 순차적으로 탐색하며 비어있는 버킷을 찾을 때까지 계속 진행
+> 2. Quadratic Probing: 2차 함수를 이용해 탐색할 위치를 찾는다.
+> 3. Double Hashing Probing: 하나의 해쉬함수에서 충돌이 발생하면 2차 해쉬함수를 이용해 새로운 주소를 할당한다. (위 두가지 방법에 비해 연산량이 많음)
+
 
