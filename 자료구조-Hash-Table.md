@@ -33,9 +33,16 @@
 #### 데이터가 적다는 기준?
 - key-value 쌍의 갯수가 6개, 8개 기준이다.
 - 각각 자료구조로 넘어가는 기준이 1이면 Switching 비용이 너무 크다.
-ex) 6 -> 7: 연결리스트
-7 -> 8: 연결리스트 -> 트리
-8 -> 7: 트리
-7 -> 6: 트리 -> 연결리스트
+ex) 
+> - 6 -> 7: 연결리스트
+> - 7 -> 8: 연결리스트 -> 트리
+> - 8 -> 7: 트리
+> - 7 -> 6: 트리 -> 연결리스트
+
+### `Open Address` VS `Separate Chaining`
+- 둘다 Worst Case에서 O(n)
+- `Open Address`방식은 연속된 공간에 데이터를 저장하기 때문에 `Separate Chaining`에 비해 캐시 효율이 높음. -> 데이터 갯수가 적으면 Open Address가 성능이 더 좋다.
+- `Separate Chaining`보다 `Open Address`은 버킷을 계속해서 사용 -> `Separate Chaining`방식은 테이블 확장을 늦출 수 있음
+
 
 
