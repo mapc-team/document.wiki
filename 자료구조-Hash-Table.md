@@ -39,10 +39,19 @@ ex)
 > - 8 -> 7: 트리
 > - 7 -> 6: 트리 -> 연결리스트
 
-### `Open Address` VS `Separate Chaining`
+#### `Open Address` VS `Separate Chaining`
 - 둘다 Worst Case에서 O(n)
 - `Open Address`방식은 연속된 공간에 데이터를 저장하기 때문에 `Separate Chaining`에 비해 캐시 효율이 높음. -> 데이터 갯수가 적으면 Open Address가 성능이 더 좋다.
 - `Separate Chaining`보다 `Open Address`은 버킷을 계속해서 사용 -> `Separate Chaining`방식은 테이블 확장을 늦출 수 있음
 
+#### 보조 해시 함수(Supplement Hash Function)
+- `key`의 해시 값을 변형하여 해시 충돌 가능성을 줄임
+- `Separate Chaining`방식을 사용할 때 함께 사용
+- Worst Case에 가까워지는 경우를 줄임
+
+### 해시 버킷 동적 확장(Resize)
+- 해시 버킷 갯수가 적으면 메모리를 아낄 수 있지만 해시 충돌로 인해 성능적으로 좋지 않다.
+- key-value쌍 데이터가 `일정 갯수` 이상이 되면 버킷 갯수를 두배로 늘림
+- `일정 갯수` : 현재 데이터 갯수가 해시 버킷의 갯수의 75%가 될때. `0.75`라는 숫자는 load factor라고 불린다.
 
 
